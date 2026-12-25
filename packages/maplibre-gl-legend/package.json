@@ -64,7 +64,7 @@
 		"pmtiles": "^4.5.0",
 		"postcss": "^8.5.32",
 		"prettier": "^3.9.10",
-		"sass": "^1.107.1",
+		"sass": "^2.0.0",
 		"svelte": "^5.57.1",
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.72.1",
